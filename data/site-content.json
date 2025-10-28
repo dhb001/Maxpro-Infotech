@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "title": "MaxPro InfoTech - Professional IT Solutions",
+    "description": "Leading IT service provider offering web development, mobile applications, cloud services, and comprehensive technology solutions for businesses worldwide.",
+    "keywords": "IT services, web development, mobile apps, cloud computing, technology solutions",
+    "author": "MaxPro InfoTech",
+    "lastModified": "2024-01-01T00:00:00Z",
+    "version": "1.0.0"
+  },
+  "header": {
+    "logo": "assets/images/logo.png",
+    "navigation": [
+      {"label": "Home", "url": "#home"},
+      {"label": "Services", "url": "#services"},
+      {"label": "About", "url": "#about"},
+      {"label": "Portfolio", "url": "#portfolio"},
+      {"label": "Contact", "url": "#contact"}
+    ],
+    "contactInfo": {
+      "phone": "+1-234-567-8900",
+      "email": "info@maxproinfotech.com"
+    }
+  },
+  "hero": {
+    "backgroundImage": "assets/images/hero-bg.jpg",
+    "headline": "Professional IT Solutions",
+    "subtext": "Empowering businesses with cutting-edge technology and innovative solutions",
+    "ctaButton": {
+      "text": "Get Started",
+      "url": "#contact"
+    },
+    "secondaryButton": {
+      "text": "Learn More",
+      "url": "#services"
+    }
+  },
+  "services": [
+    {
+      "id": "web-development",
+      "title": "Web Development",
+      "description": "Custom web solutions tailored to your business needs with modern technologies and responsive design.",
+      "icon": "assets/icons/web-dev.svg",
+      "features": [
+        "Responsive Design",
+        "SEO Optimized",
+        "Fast Loading",
+        "Cross-browser Compatible"
+      ]
+    },
+    {
+      "id": "mobile-applications",
+      "title": "Mobile Applications",
+      "description": "Native and cross-platform mobile applications that deliver exceptional user experiences.",
+      "icon": "assets/icons/mobile-app.svg",
+      "features": [
+        "iOS & Android",
+        "User-Friendly Interface",
+        "Scalable Architecture",
+        "App Store Optimization"
+      ]
+    },
+    {
+      "id": "cloud-services",
+      "title": "Cloud Services",
+      "description": "Secure and scalable cloud infrastructure solutions to modernize your business operations.",
+      "icon": "assets/icons/cloud.svg",
+      "features": [
+        "AWS & Azure",
+        "24/7 Support",
+        "Cost-Effective",
+        "High Availability"
+      ]
+    },
+    {
+      "id": "digital-marketing",
+      "title": "Digital Marketing",
+      "description": "Comprehensive digital marketing strategies to boost your online presence and drive growth.",
+      "icon": "assets/icons/marketing.svg",
+      "features": [
+        "SEO & SEM",
+        "Social Media Marketing",
+        "Content Strategy",
+        "Analytics & Reporting"
+      ]
+    },
+    {
+      "id": "it-consulting",
+      "title": "IT Consulting",
+      "description": "Expert technology consulting to help you make informed decisions and optimize your IT infrastructure.",
+      "icon": "assets/icons/consulting.svg",
+      "features": [
+        "Technology Assessment",
+        "Strategic Planning",
+        "Risk Management",
+        "Digital Transformation"
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "title": "Cybersecurity",
+      "description": "Comprehensive security solutions to protect your business from cyber threats and data breaches.",
+      "icon": "assets/icons/security.svg",
+      "features": [
+        "Threat Detection",
+        "Data Protection",
+        "Compliance Management",
+        "Security Training"
+      ]
+    }
+  ],
+  "about": {
+    "title": "About MaxPro InfoTech",
+    "description": "MaxPro InfoTech is a leading technology solutions provider with over a decade of experience in delivering innovative IT services to businesses worldwide. Our team of expert developers, designers, and consultants work together to create cutting-edge solutions that drive business growth and digital transformation.",
+    "image": "assets/images/about-us.jpg",
+    "mission": "To empower businesses with innovative technology solutions that drive growth, efficiency, and competitive advantage in the digital age.",
+    "vision": "To be the most trusted technology partner for businesses seeking digital transformation and sustainable growth.",
+    "stats": [
+      {"label": "Projects Completed", "value": "500+"},
+      {"label": "Happy Clients", "value": "200+"},
+      {"label": "Years Experience", "value": "10+"},
+      {"label": "Team Members", "value": "50+"}
+    ],
+    "values": [
+      {
+        "title": "Innovation",
+        "description": "We stay ahead of technology trends to deliver cutting-edge solutions."
+      },
+      {
+        "title": "Quality",
+        "description": "We maintain the highest standards in every project we undertake."
+      },
+      {
+        "title": "Reliability",
+        "description": "Our clients trust us to deliver on time and exceed expectations."
+      },
+      {
+        "title": "Partnership",
+        "description": "We build long-term relationships based on mutual success."
+      }
+    ]
+  },
+  "portfolio": [
+    {
+      "id": "ecommerce-platform",
+      "title": "E-commerce Platform",
+      "description": "Modern e-commerce solution with advanced features",
+      "image": "assets/images/portfolio/ecommerce.jpg",
+      "category": "Web Development",
+      "technologies": ["React", "Node.js", "MongoDB"],
+      "url": "#"
+    },
+    {
+      "id": "mobile-banking-app",
+      "title": "Mobile Banking App",
+      "description": "Secure banking application for iOS and Android",
+      "image": "assets/images/portfolio/banking-app.jpg",
+      "category": "Mobile Development",
+      "technologies": ["React Native", "Firebase", "Biometric Auth"],
+      "url": "#"
+    },
+    {
+      "id": "cloud-migration",
+      "title": "Cloud Migration Project",
+      "description": "Enterprise cloud migration and optimization",
+      "image": "assets/images/portfolio/cloud-migration.jpg",
+      "category": "Cloud Services",
+      "technologies": ["AWS", "Docker", "Kubernetes"],
+      "url": "#"
+    }
+  ],
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Ready to start your next project? Contact us today for a free consultation.",
+    "address": {
+      "street": "123 Business Avenue",
+      "city": "Tech City",
+      "state": "TC",
+      "zip": "12345",
+      "country": "USA"
+    },
+    "phone": "+1-234-567-8900",
+    "email": "info@maxproinfotech.com",
+    "hours": {
+      "weekdays": "9:00 AM - 6:00 PM",
+      "weekend": "10:00 AM - 4:00 PM"
+    }
+  },
+  "footer": {
+    "description": "MaxPro InfoTech - Your trusted partner for innovative technology solutions and digital transformation.",
+    "copyright": "© 2024 MaxPro InfoTech. All rights reserved.",
+    "socialLinks": [
+      {
+        "platform": "facebook",
+        "url": "https://facebook.com/maxproinfotech",
+        "icon": "fab fa-facebook-f"
+      },
+      {
+        "platform": "twitter",
+        "url": "https://twitter.com/maxproinfotech",
+        "icon": "fab fa-twitter"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://linkedin.com/company/maxproinfotech",
+        "icon": "fab fa-linkedin-in"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://instagram.com/maxproinfotech",
+        "icon": "fab fa-instagram"
+      }
+    ],
+    "quickLinks": [
+      {"label": "Privacy Policy", "url": "/privacy"},
+      {"label": "Terms of Service", "url": "/terms"},
+      {"label": "Sitemap", "url": "/sitemap"},
+      {"label": "Careers", "url": "/careers"}
+    ]
+  }
+}

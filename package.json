@@ -1,0 +1,48 @@
+{
+  "name": "maxpro-infotech-website",
+  "version": "1.0.0",
+  "description": "MaxPro InfoTech website with integrated content management system",
+  "main": "index.html",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "npx http-server . -p 3000 -o",
+    "preview": "npx http-server dist -p 3001 -o",
+    "test:deploy": "node deploy-test.js",
+    "deploy:test": "npm run build && npm run test:deploy",
+    "deploy:netlify": "npm run deploy:test && npx netlify deploy --prod --dir=dist",
+    "deploy:vercel": "npm run deploy:test && npx vercel --prod",
+    "deploy:github": "npm run deploy:test && gh-pages -d dist",
+    "test": "echo \"No tests specified\" && exit 0",
+    "lint": "echo \"No linting configured\" && exit 0"
+  },
+  "keywords": [
+    "website",
+    "cms",
+    "static-site",
+    "content-management",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "author": "MaxPro InfoTech",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "netlify-cli": "^17.0.0",
+    "vercel": "^32.0.0",
+    "gh-pages": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maxproinfotech/website.git"
+  },
+  "homepage": "https://maxproinfotech.com",
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

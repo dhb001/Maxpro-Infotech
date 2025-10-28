@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - MaxPro InfoTech</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../styles/reset.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+    <!-- Admin Header -->
+    <header class="admin-header">
+        <div class="admin-container">
+            <div class="admin-brand">
+                <img src="../assets/images/logo.png" alt="MaxPro InfoTech" class="admin-logo">
+                <span class="admin-title">Admin Dashboard</span>
+            </div>
+            
+            <div class="admin-user">
+                <span class="admin-username" id="admin-username">Admin</span>
+                <button class="btn btn-secondary btn-sm" id="logout-btn">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Admin Main Content -->
+    <main class="admin-main">
+        <div class="admin-container">
+            <!-- Login Form (shown when not authenticated) -->
+            <div class="admin-login" id="admin-login">
+                <div class="login-card">
+                    <h2>Admin Login</h2>
+                    <form id="login-form">
+                        <div class="form-group">
+                            <label for="username">Username</label>
+                            <input type="text" id="username" name="username" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" required>
+                        </div>
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary w-100">Login</button>
+                        </div>
+                        <div class="login-error" id="login-error"></div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Dashboard Content (shown when authenticated) -->
+            <div class="admin-dashboard" id="admin-dashboard" style="display: none;">
+                <div class="dashboard-header">
+                    <h1>Content Management Dashboard</h1>
+                    <p>Manage your website content and settings</p>
+                </div>
+
+                <div class="dashboard-grid">
+                    <!-- Quick Stats -->
+                    <div class="dashboard-card">
+                        <h3>Quick Stats</h3>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-number">6</span>
+                                <span class="stat-label">Services</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">3</span>
+                                <span class="stat-label">Portfolio Items</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">1</span>
+                                <span class="stat-label">Pages</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    <div class="dashboard-card">
+                        <h3>Quick Actions</h3>
+                        <div class="action-buttons">
+                            <button class="btn btn-primary" id="edit-content-btn">
+                                📝 Edit Website Content
+                            </button>
+                            <button class="btn btn-secondary" id="manage-images-btn">
+                                🖼️ Manage Images
+                            </button>
+                            <button class="btn btn-secondary" id="view-site-btn">
+                                👁️ View Live Site
+                            </button>
+                            <button class="btn btn-info" id="edit-mode-btn">
+                                ✏️ Open Edit Mode
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Recent Activity -->
+                    <div class="dashboard-card">
+                        <h3>Recent Activity</h3>
+                        <div class="activity-list" id="activity-list">
+                            <p class="no-activity">No recent activity</p>
+                        </div>
+                    </div>
+
+                    <!-- System Status -->
+                    <div class="dashboard-card">
+                        <h3>System Status</h3>
+                        <div class="status-list">
+                            <div class="status-item">
+                                <span class="status-indicator status-success"></span>
+                                <span>Website Online</span>
+                            </div>
+                            <div class="status-item">
+                                <span class="status-indicator status-success"></span>
+                                <span>Content System</span>
+                            </div>
+                            <div class="status-item">
+                                <span class="status-indicator status-success"></span>
+                                <span>Image Storage</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <!-- Error handling and user feedback must be loaded first -->
+    <script src="../scripts/error-handler.js"></script>
+    <script src="../scripts/user-feedback.js"></script>
+    
+    <!-- Core application scripts -->
+    <script src="../scripts/auth-manager.js"></script>
+    <script src="../scripts/data-manager.js"></script>
+    <script src="../scripts/main.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
